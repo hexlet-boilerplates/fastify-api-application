@@ -15,16 +15,16 @@
   },
   "license": "MIT",
   "dependencies": {
-    "@fastify/autoload": "^6.5.1",
-    "@fastify/sensible": "^6.0.7",
-    "fastify": "^5.12.7",
-    "fastify-cli": "8.0.3",
+    "@fastify/autoload": "^6.6.0",
+    "@fastify/sensible": "^6.0.8",
+    "fastify": "^5.12.8",
+    "fastify-cli": "8.0.4",
     "fastify-plugin": "^6.0.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "knip": "^6.43.0",
-    "oxfmt": "^0.74.0",
+    "@types/node": "^26.6.11",
+    "knip": "^6.50.0",
+    "oxfmt": "^0.81.0",
     "typescript": "~7.0.2"
   }
 }
