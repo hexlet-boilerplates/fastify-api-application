@@ -23,8 +23,8 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "knip": "^6.50.0",
-    "oxfmt": "^0.81.0",
+    "knip": "^6.55.0",
+    "oxfmt": "^0.82.0",
     "typescript": "~7.0.2"
   }
 }
